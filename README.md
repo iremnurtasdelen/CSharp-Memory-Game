@@ -15,6 +15,27 @@ Oyuncunun amacı, kapalı kartları açarak aynı görsele sahip kart çiftlerin
 - Bütün kart çiftleri eşleştirildiğinde oyun tamamlanır.
 - Oyuncunun tamamladığı süre kaydedilir.
 
+## 🛠️ Teknik Özellikler
+
+### ⚙️ Sistem Gereksinimleri
+
+| Gereksinim | Açıklama |
+| :--- | :--- |
+| İşletim Sistemi | Windows XP ve üzeri |
+| .NET Framework | .NET Framework 4.7.2 veya daha yüksek sürüm |
+| RAM | En az 512 MB (önerilen: 2 GB) |
+| Disk Alanı | 50 MB |
+
+### 💻 Yazılım Gereksinimleri
+
+| Gereksinim | Açıklama |
+| :--- | :--- |
+| Geliştirme Ortamı | Visual Studio 2017 veya üstü |
+| Programlama Dili | C# 7.0+ |
+| System.Windows.Forms | Kullanıcı arayüzü bileşenleri |
+| System.Drawing | Grafik kütüphanesi |
+| System.Media | Ses oynatma işlemleri |
+
 ## ✨ Temel Özellikler
 
 ### 1. Kart Eşleştirme Mekanizması
