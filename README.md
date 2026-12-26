@@ -69,8 +69,97 @@ Yeni rekor elde edildiğinde otomatik güncellenmesi.
 | System.Media | Ses oynatma |
 | Visual Studio | Geliştirme ortamı |
 
+🛠️ Kullanılan Teknolojiler
+
+Teknoloji
+
+Açıklama
+
+C#
+
+Programlama dili
+
+Windows Forms
+
+Grafik kullanıcı arayüzü
+
+.NET Framework 4.7.2
+
+Uygulama çatısı
+
+System.Drawing
+
+Grafik işlemleri
+
+System.Media
+
 Ses oynatma
 
 Visual Studio
 
 Geliştirme ortamı
+
+💻 Kodlama Yapısı ve Kullanılan Programlama Kavramları
+
+Polimorfizm (Method Overloading)
+
+KartTiklamayiIsle metodunun farklı parametrelerle aşırı yüklenmesi.
+
+Olay Tabanlı Programlama
+
+Kart_Click: Kart tıklama olayı.
+
+EslesmeTimer_Tick: Eşleşme kontrol zamanlayıcısı.
+
+SureTimer_Tick: Oyun süresini takip eden zamanlayıcı.
+
+Kapsülleme (Encapsulation)
+
+Özel değişkenlerin kullanılması.
+
+Oyun durumunu kontrol eden değişkenlerin yönetilmesi.
+
+Oyun bileşenlerinin merkezi olarak kontrol edilmesi.
+
+## 🔀 Kullanılan Algoritma
+
+### Fisher-Yates Karıştırma Algoritması
+
+Kartların oyun başlangıcında rastgele sıralanmasını sağlamak için Fisher-Yates karıştırma algoritması kullanılmıştır.
+
+Bu algoritma, listedeki elemanların rastgele yer değiştirmesini sağlayarak her oyunda farklı bir kart düzeni oluşturur.
+
+## 📁 Proje Dosya Yapısı
+
+```text
+hafiza_oyunu_31/
+│
+├── Form1.cs
+├── Form1.Designer.cs
+├── Form1.resx
+├── Program.cs
+├── App.config
+├── hafiza_oyunu_31.csproj
+│
+├── Properties/
+│   ├── AssemblyInfo.cs
+│   ├── Resources.Designer.cs
+│   ├── Resources.resx
+│   ├── Settings.Designer.cs
+│   └── Settings.settings
+│
+└── Resources/
+    ├── 1.png - 8.png
+    ├── back.png
+    ├── click.wav
+    ├── dogru.wav
+    └── yanlis.wav
+
+## ⚙️ Sistem Gereksinimleri
+
+| Gereksinim | Açıklama |
+|---|---|
+| İşletim Sistemi | Windows XP ve üzeri (uyumluluk kullanılan .NET sürümüne bağlıdır) |
+| .NET Framework | 4.7.2 veya üzeri |
+| RAM | En az 512 MB (önerilen 2 GB) |
+| Disk Alanı | Yaklaşık 50 MB |
