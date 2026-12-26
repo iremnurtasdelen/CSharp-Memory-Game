@@ -82,7 +82,7 @@ Bu algoritma, listedeki elemanların rastgele yer değiştirmesini sağlayarak h
 
 ## 📁 Proje Dosya Yapısı
 
-```text
+
 hafiza_oyunu_31/
 │
 ├── Form1.cs
@@ -129,7 +129,7 @@ GitHub repository sayfasındaki **Code → Download ZIP** seçeneğini kullanara
 
 Visual Studio üzerinden projeyi derleyebilir veya uygun proje yapılandırmasıyla aşağıdaki komutları kullanabilirsiniz:
 
-```bash
+
 dotnet build
 
 
