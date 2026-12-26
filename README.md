@@ -58,29 +58,16 @@ Oyun açıldığında mevcut rekorun gösterilmesi.
 
 Yeni rekor elde edildiğinde otomatik güncellenmesi.
 
-🛠️ Kullanılan Teknolojiler
+## 🛠️ Kullanılan Teknolojiler
 
-Teknoloji
-
-Açıklama
-
-C#
-
-Programlama dili
-
-Windows Forms
-
-Grafik kullanıcı arayüzü
-
-.NET Framework 4.7.2
-
-Uygulama çatısı
-
-System.Drawing
-
-Grafik işlemleri
-
-System.Media
+| Teknoloji | Açıklama |
+|---|---|
+| C# | Programlama dili |
+| Windows Forms | Grafik kullanıcı arayüzü |
+| .NET Framework 4.7.2 | Uygulama çatısı |
+| System.Drawing | Grafik işlemleri |
+| System.Media | Ses oynatma |
+| Visual Studio | Geliştirme ortamı |
 
 Ses oynatma
 
