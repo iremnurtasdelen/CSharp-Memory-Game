@@ -154,4 +154,18 @@ Kullanıcı ayarları Settings.settings üzerinden yönetilir.
 | Zaman ilerlemiyor | `SureTimer` zamanlayıcısının başlatıldığını kontrol edin. |
 | Rekor kaydedilmiyor | Uygulamanın kayıt konumuna yazma iznini kontrol edin. |
 
+## 🎓 Eğitim Amaçlı Kazanımlar
+Bu proje aşağıdaki programlama kavramlarını uygulamalı olarak geliştirmek amacıyla hazırlanmıştır:
+- Olay Tabanlı Programlama (Event-Driven Programming)
+- Polimorfizm (Method Overloading)
+- Kapsülleme (Encapsulation)
+- Zamanlayıcı (Timer) kullanımı
+- Grafik Kullanıcı Arayüzü (GUI) tasarımı
+- Ses ve kaynak yönetimi
+- Dosya ve ayar yönetimi
+- Veri yapıları ve rastgele sıralama algoritmaları
+
+## 📝 Lisans
+Bu proje eğitim amaçlı geliştirilmiştir.
+
 
