@@ -69,36 +69,6 @@ Yeni rekor elde edildiğinde otomatik güncellenmesi.
 | System.Media | Ses oynatma |
 | Visual Studio | Geliştirme ortamı |
 
-🛠️ Kullanılan Teknolojiler
-
-Teknoloji
-
-Açıklama
-
-C#
-
-Programlama dili
-
-Windows Forms
-
-Grafik kullanıcı arayüzü
-
-.NET Framework 4.7.2
-
-Uygulama çatısı
-
-System.Drawing
-
-Grafik işlemleri
-
-System.Media
-
-Ses oynatma
-
-Visual Studio
-
-Geliştirme ortamı
-
 💻 Kodlama Yapısı ve Kullanılan Programlama Kavramları
 
 Polimorfizm (Method Overloading)
@@ -154,6 +124,8 @@ hafiza_oyunu_31/
     ├── click.wav
     ├── dogru.wav
     └── yanlis.wav
+
+
 
 ## ⚙️ Sistem Gereksinimleri
 
