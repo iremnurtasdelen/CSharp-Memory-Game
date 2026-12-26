@@ -115,21 +115,16 @@ hafiza_oyunu_31/
 | RAM | En az 512 MB (önerilen 2 GB) |
 | Disk Alanı | Yaklaşık 50 MB |
 
-## 🚀 Kurulum ve Çalıştırma
-
-### 1. Projeyi İndirme
-
-GitHub repository sayfasındaki **Code → Download ZIP** seçeneğini kullanarak projeyi indirebilirsiniz.
-
-### 2. Projeyi Açma
-
-İndirilen ZIP dosyasını çıkardıktan sonra `.sln` dosyasını Visual Studio ile açın.
-
-### 3. Derleme
-
+🚀 Kurulum ve Çalıştırma
+1. Projeyi İndirme
+GitHub repository sayfasındaki Code → Download ZIP seçeneğini kullanarak projeyi indirebilirsiniz.
+2. Projeyi Açma
+İndirilen ZIP dosyasını çıkardıktan sonra .sln dosyasını Visual Studio ile açın.
+3. Derleme
 Visual Studio üzerinden projeyi derleyebilir veya uygun proje yapılandırmasıyla aşağıdaki komutları kullanabilirsiniz:
-
-
 dotnet build
+Release modunda derlemek için:
+dotnet build --configuration Release
+Not: Proje .NET Framework tabanlı olduğu için derleme ortamında uygun .NET Framework Developer Pack ve MSBuild araçlarının bulunması gerekebilir.
 
 
