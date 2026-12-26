@@ -115,7 +115,7 @@ hafiza_oyunu_31/
 | RAM | En az 512 MB (önerilen 2 GB) |
 | Disk Alanı | Yaklaşık 50 MB |
 
-🚀 Kurulum ve Çalıştırma
+## 🚀 Kurulum ve Çalıştırma
 1. Projeyi İndirme
 GitHub repository sayfasındaki Code → Download ZIP seçeneğini kullanarak projeyi indirebilirsiniz.
 2. Projeyi Açma
@@ -126,5 +126,32 @@ dotnet build
 Release modunda derlemek için:
 dotnet build --configuration Release
 Not: Proje .NET Framework tabanlı olduğu için derleme ortamında uygun .NET Framework Developer Pack ve MSBuild araçlarının bulunması gerekebilir.
+4. Oyunu Başlatma
+Visual Studio üzerinden F5 tuşuna basarak oyunu çalıştırabilirsiniz.
+
+## 🕹️ Oynanış Talimatları
+1. Oyunu başlatın.
+2. Yeni Oyun butonuna tıklayın.
+3. Açmak istediğiniz karta tıklayın.
+4. İkinci kartı açarak eşleşmeyi kontrol edin.
+5. Eşleşen kartlar açık kalır.
+6. Eşleşmeyen kartlar tekrar kapanır.
+7. Bütün kartları eşleştirerek oyunu tamamlayın.
+8. Geçen sürenizi ve rekorunuzu takip edin.
+
+## 📊 Veri Yönetimi
+Oyunda aşağıdaki bilgiler yerel olarak saklanır:
+- En iyi oyun süresi.
+- Oyuncunun oyun performansına ilişkin kayıtlar (uygulamada desteklendiği ölçüde).
+Kullanıcı ayarları Settings.settings üzerinden yönetilir.
+
+## 🐛 Sık Karşılaşılan Sorunlar
+
+| Sorun | Kontrol Edilmesi Gerekenler |
+| :--- | :--- |
+| Sesler çalmıyor | Ses dosyalarının doğru konumda ve kaynaklara eklenmiş olduğunu kontrol edin. |
+| Kartlar açılmıyor | Kartların `Enabled` ve tıklama olaylarını kontrol edin. |
+| Zaman ilerlemiyor | `SureTimer` zamanlayıcısının başlatıldığını kontrol edin. |
+| Rekor kaydedilmiyor | Uygulamanın kayıt konumuna yazma iznini kontrol edin. |
 
 
