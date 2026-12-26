@@ -127,26 +127,21 @@ hafiza_oyunu_31/
     ├── dogru.wav
     └── yanlis.wav
 
-## ⚙️ Sistem Gereksinimleri
-
-| Gereksinim | Açıklama |
-|---|---|
-| İşletim Sistemi | Windows XP ve üzeri (uyumluluk kullanılan .NET sürümüne bağlıdır) |
-| .NET Framework | 4.7.2 veya üzeri |
-| RAM | En az 512 MB (önerilen 2 GB) |
-| Disk Alanı | Yaklaşık 50 MB |
 
 ## 🚀 Kurulum ve Çalıştırma
 1. Projeyi İndirme
 GitHub repository sayfasındaki Code → Download ZIP seçeneğini kullanarak projeyi indirebilirsiniz.
+
 2. Projeyi Açma
 İndirilen ZIP dosyasını çıkardıktan sonra .sln dosyasını Visual Studio ile açın.
+
 3. Derleme
 Visual Studio üzerinden projeyi derleyebilir veya uygun proje yapılandırmasıyla aşağıdaki komutları kullanabilirsiniz:
 dotnet build
 Release modunda derlemek için:
 dotnet build --configuration Release
 Not: Proje .NET Framework tabanlı olduğu için derleme ortamında uygun .NET Framework Developer Pack ve MSBuild araçlarının bulunması gerekebilir.
+
 4. Oyunu Başlatma
 Visual Studio üzerinden F5 tuşuna basarak oyunu çalıştırabilirsiniz.
 
