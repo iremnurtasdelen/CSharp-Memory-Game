@@ -125,7 +125,7 @@ hafiza_oyunu_31/
     ├── dogru.wav
     └── yanlis.wav
 
-
+j
 
 ## ⚙️ Sistem Gereksinimleri
 
@@ -135,3 +135,4 @@ hafiza_oyunu_31/
 | .NET Framework | 4.7.2 veya üzeri |
 | RAM | En az 512 MB (önerilen 2 GB) |
 | Disk Alanı | Yaklaşık 50 MB |
+
